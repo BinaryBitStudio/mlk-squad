@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<squad name="M.L.K">
+<squad name="Mystic Unit">
+    <email>contacto@email.com</email>
+    <web>https://binarybitstudio.github.io/mlk-squad/</web>
     <picture>logo.paa</picture>
-    <title>MLK SQUAD</title>
+    <title>MLK Squad</title>
 
-    <member id="76561198135148482" nick="IntSow" name="Steve Oconor" />
+    <member id="76561198135148482" nick="IntSow" name="Comandante"/>
 </squad>
-
